@@ -1,0 +1,6 @@
+core1:
+  cmd: "echo good luck!"
+
+core2:
+  cmd: |
+      sleep 2 && python$(cat python-version.txt) ~/_see/libtest/core/run2.py
